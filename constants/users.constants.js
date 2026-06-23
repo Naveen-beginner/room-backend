@@ -5,14 +5,14 @@ export const USERS = [
     },
     {
         id: "user2",
-        name: "Ravi",
+        name: "Karthik",
     },
     {
         id: "user3",
-        name: "Sai",
+        name: "Siva",
     },
     {
         id: "user4",
-        name: "Kiran",
+        name: "Harsha",
     },
   ];
