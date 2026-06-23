@@ -1,0 +1,22 @@
+{
+  "expenses": [
+    {
+      "id": "546c39e3-6c8e-4f98-9800-31ba89483906",
+      "title": "Auto to theatre",
+      "subtitle": "Peddi movie",
+      "amount": 100,
+      "paidBy": "user3",
+      "category": "Transport",
+      "date": "2026-06-23T15:39:33.728707"
+    },
+    {
+      "id": "11249581-e6f4-4e1f-bedf-640c388ec429",
+      "title": "Milk",
+      "subtitle": "Morning milk",
+      "amount": 100,
+      "paidBy": "user1",
+      "category": "Food",
+      "date": "2026-06-23T15:13:03.700532"
+    }
+  ]
+}
